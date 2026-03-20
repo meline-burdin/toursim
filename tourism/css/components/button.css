@@ -1,0 +1,26 @@
+.btn-lyon {
+  background-color: #e67e22; 
+  color: white;
+  padding: 12px 25px;
+  border-radius: 50px; 
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn-lyon:hover {
+  background-color: #d68d4d; 
+  transform: scale(1.05); 
+}
+
+.btn-blue {
+  background-color: white;
+  color: black;
+  border: 2px solid white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  margin: 50px;
+}
+
